@@ -32,11 +32,28 @@
 
 # Set in Python
 
-set = {10,20,10,20,10,30,40}
+# set = {10,20,10,20,10,30,40}
 
-print(set)
+# print(set)
 
-set_to_list = list(set)
+# set_to_list = list(set)
 
-print(set_to_list)
+# print(set_to_list)
+
+a = {10,20,30}
+
+b = {30,40,50}
+
+combined_a_b = a.union(b) # union of sets
+
+print("Combined sets: ", combined_a_b)
+
+
+# intersection of sets
+
+intersection_a_b = a.intersection(b)
+
+print("Intersection of sets: ", intersection_a_b)
+
+
 
